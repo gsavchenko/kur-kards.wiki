@@ -1,4 +1,5 @@
-# Kur Kards Setup Guide
+Credit: Thanks to Alistair Isreal for providing this [tutorial](https://levelup.gitconnected.com/elixir-phoenix-typescript-and-react-2020-edition-32ceb753705) that the setup guide is based (copied) on.
+
 ## Prerequisites
 This guide assumes you already have the following set up:
 - Elixir (1.12.1), which means you’ll also need
